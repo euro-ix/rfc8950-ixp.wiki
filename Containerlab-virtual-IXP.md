@@ -57,3 +57,10 @@ topology:
 ```
 
 Note the name and the link endpoint towards the brixp bridge. All the other pieces are totally up to you. You may follow the [documentation](https://containerlab.dev/manual/topo-def-file/).
+
+## Rules
+
+* This is a cooperative environment, do not negatively interfere with others.
+* The environment is provided AS IS and best-effort. No guarantees at all. I.e. your data may get lost.
+* Please respect licenses of vendors etc.
+* If you find an issue or need some support, contact André
