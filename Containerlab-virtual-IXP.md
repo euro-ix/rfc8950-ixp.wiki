@@ -10,7 +10,7 @@ If you want to get access, please contact André (via Mattermost or e-mail) with
 * A preferred AS number (otherwise a private ASN will be assigned to you)
 
 In return you will get:
-* SSH access to netsim.bcix.de and sudo access to the containerlab and docker command
+* SSH access to netsim.bcix.de and `sudo` access to the `containerlab` and `docker` commands
 * An interfaces on the virtual peering bridge
 * An IPv6 address for the peering LAN
 * Some private IPv4 address space that may be announced.
