@@ -3,6 +3,7 @@ Welcome to the rfc8950-ixp wiki!
 Working Group Meeting Notes
 ===========================
 
+ * [23-01-2024 Notes](https://github.com/euro-ix/rfc8950-ixp/wiki/23%E2%80%9001%E2%80%902024-Notes)
  * [19‐12‐2023 Notes](https://github.com/euro-ix/rfc8950-ixp/wiki/19%E2%80%9012%E2%80%902023-Notes)
  * [19‐11‐2023 Notes](https://github.com/euro-ix/rfc8950-ixp/wiki/19%E2%80%9011%E2%80%902023-Notes)
  * [17‐10‐2023 Notes](https://github.com/euro-ix/rfc8950-ixp/wiki/17%E2%80%9010%E2%80%902023-Notes)
